@@ -43,3 +43,75 @@
 }
 
 /* goods */
+.goods .header {
+  height: 112px;
+}
+
+.goods .header .left {
+  display: flex;
+  align-items: center;
+}
+
+.goods .header .left h2 {
+  font-size: 30px;
+}
+
+.goods .header .left small {
+  font-size: 16px;
+  color: #a1a1a1;
+  margin-left: 35px;
+}
+
+.goods .header .right span {
+  font-size: 16px;
+  color: #a1a1a1;
+}
+
+.goods .good-list {
+  display: flex;
+  justify-content: space-between;
+}
+
+.goods .good-list .good {
+  height: 404px;
+  width: 304px;
+}
+
+.goods .good-list .good img {
+  width: 100%;
+}
+
+.goods .good-list .description {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-evenly;
+  align-items: center;
+  height: 100px;
+  background: #eef9f4;
+}
+
+.goods .good-list .description h3 {
+  width: 100%;
+  font-size: 20px;
+  color: 333;
+  padding: 0 25px;
+  text-align: center;
+
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  overflow: hidden;
+}
+
+.goods .good-list .description .price {
+  font-size: 22px;
+  color: #aa2113;
+  line-height: 31px;
+  letter-spacing: 1.1px;
+}
+
+.goods .good-list .description .price::before {
+  content: "￥";
+  font-size: 18px;
+  line-height: 31px;
+  letter-spacing: 1.1px;
+}
