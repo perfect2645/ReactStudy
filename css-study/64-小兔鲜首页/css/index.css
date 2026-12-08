@@ -229,3 +229,97 @@
   white-space: nowrap;
   padding: 15px 0 7px;
 }
+
+/* 最新专题 */
+
+.recommend .header {
+  height: auto;
+  padding-top: 100px;
+  padding-bottom: 30px;
+}
+
+.recommend .header h2 {
+  font-size: 30px;
+}
+
+.recommend .good-list {
+  display: flex;
+  justify-content: space-between;
+}
+
+.recommend .good-list li {
+  width: 405px;
+}
+
+.recommend .good-list li a {
+  height: 288px;
+
+  display: flex;
+  align-items: end;
+  padding: 15px;
+
+  color: #fff;
+}
+
+.recommend .good-list .good-1 {
+  background: url("../images/最新专题1.png") no-repeat;
+}
+.recommend .good-list .good-2 {
+  background: url("../images/最新专题2.png") no-repeat;
+}
+.recommend .good-list .good-3 {
+  background: url("../images/最新专题3.png") no-repeat;
+}
+
+.recommend .good-list li a section {
+  display: flex;
+  width: 100%;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.recommend .good-list li a section .description h3 {
+  font-size: 20px;
+  line-height: 28px;
+}
+
+.recommend .good-list li a section .description p {
+  margin-top: 6px;
+  font-size: 16px;
+}
+
+.recommend .good-list li a section .price {
+  font-size: 18px;
+  line-height: 22px;
+  color: #aa2113;
+  background-color: #fff;
+  padding: 0 7px;
+}
+.recommend .good-list li a section .price::before {
+  content: "￥";
+  font-size: 14px;
+  color: #aa2113;
+}
+
+.recommend .good-list li .interaction {
+  display: flex;
+  justify-content: space-between;
+  padding: 26px 15px;
+}
+
+.recommend .good-list li .interaction div {
+  display: flex;
+  align-items: center;
+
+  font-size: 14px;
+  color: #666;
+}
+
+.recommend .good-list li .interaction div:first-child {
+  margin-right: 20px;
+}
+
+.recommend .good-list li .interaction .icon-likefill {
+  font-size: 16px;
+  color: #aa2113;
+}

@@ -20,6 +20,20 @@
       "unicode_decimal": 59055
     },
     {
+      "icon_id": "249173",
+      "name": "like_fill",
+      "font_class": "likefill",
+      "unicode": "e69d",
+      "unicode_decimal": 59037
+    },
+    {
+      "icon_id": "1226879",
+      "name": "browse",
+      "font_class": "browse",
+      "unicode": "e6c0",
+      "unicode_decimal": 59072
+    },
+    {
       "icon_id": "2116594",
       "name": "ARROW",
       "font_class": "ARROW",
@@ -32,6 +46,13 @@
       "font_class": "kefu",
       "unicode": "e625",
       "unicode_decimal": 58917
+    },
+    {
+      "icon_id": "15838447",
+      "name": "comment",
+      "font_class": "comment",
+      "unicode": "e668",
+      "unicode_decimal": 58984
     },
     {
       "icon_id": "28943321",
