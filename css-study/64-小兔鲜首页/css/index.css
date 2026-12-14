@@ -323,3 +323,23 @@
   font-size: 16px;
   color: #aa2113;
 }
+
+/* 返回顶部 */
+.back-top {
+  position: fixed;
+  bottom: 50px;
+  right: 250px;
+
+  width: 80px;
+  height: 80px;
+  background-color: #00be9a;
+
+  color: #fff;
+  text-align: center;
+
+  z-index: 999;
+}
+
+html {
+  scroll-behavior: smooth;
+}
